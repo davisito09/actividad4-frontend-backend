@@ -1,0 +1,6 @@
+Actividad 4
+
+Tema:
+REST con Swagger, ReactJS, Hooks, Context API, Axios y despliegue.
+
+Este documento es un ejemplo base para complementar el trabajo académico.
